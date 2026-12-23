@@ -32,3 +32,5 @@ Lalu di Claude Code: `/product-design fondasi`, `/product-design keputusan pola 
 - `reference/belajar.md`: urutan prioritas, jalur 12 minggu, latihan bedah, produk acuan
 - `scripts/cek-desain.mjs`: cek kelengkapan `docs/design.md` dan catatan keputusan; `scripts/selftest.mjs` uji mandirinya
 - `reference/sumber.md`: sumber yang dibaca dan apa yang diambil
+
+Sumber tiap aturan dan kekuatan buktinya ada di [reference/dasar.md](reference/dasar.md).

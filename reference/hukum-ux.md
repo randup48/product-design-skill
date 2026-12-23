@@ -2,6 +2,8 @@
 
 Dipakai untuk **memutuskan** dan **menjelaskan**. Setiap kali dipakai, tulis akibat konkretnya di layar, bukan hanya nama hukumnya.
 
+**Nama hukum bukan bukti.** Kekuatan buktinya berbeda-beda, lihat [dasar.md](dasar.md). Pakai sebagai dugaan yang diuji di layar nyata.
+
 ## Hukum UX (Laws of UX)
 
 | Hukum | Isi singkat | Akibat di UI |
@@ -9,7 +11,7 @@ Dipakai untuk **memutuskan** dan **menjelaskan**. Setiap kali dipakai, tulis aki
 | Fitts | waktu mencapai target bergantung jarak dan ukurannya | aksi utama besar dan dekat; target sentuh ≥ 44px; aksi berbahaya dijauhkan dari aksi utama |
 | Hick | waktu memutuskan naik dengan jumlah dan rumitnya pilihan | kelompokkan menu, beri default, sembunyikan yang jarang |
 | Jakob | pengguna berharap app bekerja seperti app lain yang biasa dipakai | pakai pola umum (logo ke beranda, kotak cari di atas) kecuali ada alasan kuat |
-| Miller | ingatan kerja sekitar 7 ± 2 hal | jangan minta pengguna mengingat; pecah daftar panjang jadi kelompok |
+| Miller | ingatan kerja terbatas (7 ± 2; perkiraan baru ± 4 potongan) | jangan minta pengguna mengingat; pecah deretan jadi kelompok. **Bukan** alasan membatasi menu jadi 7 |
 | Doherty | produktivitas naik bila respons < 400 ms | umpan balik instan, optimistic update, skeleton |
 | Tesler | ada kompleksitas yang tidak bisa dihilangkan | pindahkan ke sistem (isi otomatis), bukan ke pengguna |
 | Postel | terima masukan dengan longgar, keluarkan dengan rapi | terima URL tanpa https, tanggal berbagai format; tampilkan dalam satu format |
@@ -18,13 +20,13 @@ Dipakai untuk **memutuskan** dan **menjelaskan**. Setiap kali dipakai, tulis aki
 | Peak-End | pengalaman dinilai dari puncak dan akhirnya | buat momen selesai jelas dan menyenangkan; error di akhir alur paling merusak kesan |
 | Serial Position | item pertama dan terakhir paling diingat | menu terpenting di awal dan akhir daftar |
 | Von Restorff | yang berbeda paling diingat | hanya satu hal yang menonjol per layar (aksi utama) |
-| Zeigarnik | tugas yang belum selesai lebih diingat | tunjukkan progres dan apa yang belum selesai |
+| Ovsiankina (bukan Zeigarnik) | orang cenderung **melanjutkan** tugas yang terputus; klaim "lebih diingat" tidak terbukti di meta-analisis 2025 | simpan posisi terakhir dan tawarkan "Lanjutkan"; jangan memakai "Zeigarnik" sebagai alasan |
 | Goal-Gradient | makin dekat tujuan, makin terdorong | tampilkan kemajuan langkah ("2 dari 3") |
 | Estetika-kegunaan | desain indah terasa lebih mudah dipakai | rapikan tampilan, tapi uji kegunaan tanpa tertipu tampilan |
 | Pengguna aktif | orang langsung memakai, tidak membaca manual | bantuan di tempat, bukan tutorial di awal |
 | Model mental | gambaran pengguna tentang cara sistem bekerja | struktur dan nama mengikuti cara pikir pengguna, bukan database |
 | Beban kognitif / pemenggalan | sumber daya mental terbatas; info dipotong jadi kelompok bermakna | kelompokkan field, nomor dipisah per 3–4 digit |
-| Kelebihan pilihan | terlalu banyak opsi membuat bingung | kurangi pilihan, beri rekomendasi |
+| Kelebihan pilihan | **tergantung keadaan**; rata-rata pengaruhnya nyaris nol di meta-analisis 50 eksperimen | jangan memotong pilihan atas dasar ini saja; bantu membandingkan, beri rekomendasi, saringan |
 | Perhatian selektif | orang hanya memperhatikan yang terkait tujuannya | jangan taruh info penting di tempat yang mirip iklan |
 | Flow | fokus penuh saat tantangan dan kemampuan seimbang | jangan potong alur dengan dialog yang tidak perlu |
 

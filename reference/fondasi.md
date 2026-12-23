@@ -40,7 +40,7 @@ mewujudkannya; tentukan IA dulu, baru navigasinya (NN/g).
 1. **Inventaris**: daftar semua jenis isi dan fungsi.
 2. **Kelompokkan** menurut cara pengguna berpikir (model mental), bukan struktur database.
 3. **Beri nama** dengan kata pengguna.
-4. **Peta app** sebagai pohon; cek dengan ui-polish `alur.md` (3–7 menu utama, sering dipakai ≤ 2 klik, kedalaman ≤ 3).
+4. **Peta app** sebagai pohon; cek dengan ui-polish `alur.md` (nama jelas, pengelompokan masuk akal, jalan pintas untuk yang tersering).
 **Tanya** kalau ada lebih dari satu pengelompokan yang masuk akal.
 
 ## 5. Alur tugas utama
