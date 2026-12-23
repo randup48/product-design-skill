@@ -13,15 +13,20 @@ Aplikasi yang bagus terasa: **mudah dipahami** (tidak perlu menebak), **nyaman**
 **konsisten** (semua bagian terasa satu produk), dan **berkarakter** (mudah diingat). Kelima rasa itu tidak muncul dari selera; muncul dari
 keputusan yang punya alasan.
 
-## Tiga skill, tiga pertanyaan
+## Keluarga skill: satu pertanyaan tiap skill
 
 | Skill | Pertanyaan | Hasil |
 |---|---|---|
 | **product-design** (ini) | Kenapa app ini begini? Apa strukturnya? | `docs/design.md` (fondasi + kartu), `docs/keputusan/NNN-*.md` |
+| spek-fitur | Persisnya harus berperilaku bagaimana? | `docs/spek/NNN-*.md` |
+| [identitas-brand](https://github.com/randup48/identitas-brand-skill) | Rupanya seperti apa? | logo, palet, font |
 | [copywriter-human](https://github.com/randup48/copywriter-human-skill) | Kata apa yang dipakai? | teks layar, kartu suara |
 | [ui-polish](https://github.com/randup48/ui-polish-skill) | Sudah rapi, terbaca, dan bekerja di semua ukuran? | perbaikan, audit, critique |
+| uji-alur | Alurnya benar-benar bekerja? | test Playwright |
+| siap-rilis | Aman dirilis, dan bisa balik? | laporan rilis |
 
-Urutan wajar untuk app/fitur baru: product-design `fondasi` → bangun → copywriter-human → ui-polish. Kalau app sudah ada dan punya
+Urutan wajar untuk app baru: product-design `fondasi` → identitas-brand → spek-fitur → bangun (Angular: angular-rapi) → copywriter-human → ui-polish →
+uji-alur → siap-rilis. Fitur kecil cukup spek-fitur → bangun → ui-polish. Bug → bedah-bug. Kalau app sudah ada dan punya
 `docs/design.md`, baca itu dulu (Langkah 0) dan pakai sebagai patokan.
 
 ## Langkah 0
@@ -73,6 +78,11 @@ status "menggantikan NNN" dan tandai yang lama "digantikan oleh NNN".
 Hierarki visual · Arsitektur informasi · Navigasi & alur · Konsistensi & sistem desain · Interaksi & state · Kemudahan & beban kognitif ·
 Tipografi, warna & komposisi · Responsif & aksesibilitas · Konten & state kosong · Performa yang terasa.
 Untuk tiap aspek: apa yang harus diputuskan, pertanyaan pemandu, dan default yang aman ada di [sepuluh-aspek.md](reference/sepuluh-aspek.md).
+
+## Alat
+`node scripts/cek-desain.mjs <repo>` (Node ≥ 18, tanpa dependensi): bagian `docs/design.md` yang belum ada atau kosong, catatan keputusan tanpa alasan, dengan satu pilihan
+saja, atau beralasan "biar modern", status yang tidak sinkron, dan tautan putus. Jalankan setelah mode `fondasi` dan `keputusan`. App kecil boleh sengaja tidak punya
+semua bagian; sebut alasannya, jangan mengisi demi script. `node scripts/selftest.mjs` wajib lulus setelah script diubah.
 
 ## Referensi
 

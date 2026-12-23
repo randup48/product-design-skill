@@ -30,4 +30,5 @@ Lalu di Claude Code: `/product-design fondasi`, `/product-design keputusan pola 
 - `reference/hukum-ux.md`: hukum UX, Gestalt, heuristik Nielsen, batas waktu respons, POUR; masing-masing dengan akibat konkret di UI
 - `reference/keputusan.md`: templat catatan keputusan + contoh
 - `reference/belajar.md`: urutan prioritas, jalur 12 minggu, latihan bedah, produk acuan
+- `scripts/cek-desain.mjs`: cek kelengkapan `docs/design.md` dan catatan keputusan; `scripts/selftest.mjs` uji mandirinya
 - `reference/sumber.md`: sumber yang dibaca dan apa yang diambil
