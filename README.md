@@ -33,4 +33,19 @@ Lalu di Claude Code: `/product-design fondasi`, `/product-design keputusan pola 
 - `scripts/cek-desain.mjs`: cek kelengkapan `docs/design.md` dan catatan keputusan; `scripts/selftest.mjs` uji mandirinya
 - `reference/sumber.md`: sumber yang dibaca dan apa yang diambil
 
-Sumber tiap aturan dan kekuatan buktinya ada di [reference/dasar.md](reference/dasar.md).
+## Referensi & kredit
+
+Skill ini berdiri di atas karya orang lain. Terima kasih untuk:
+
+- **Laws of UX (Jon Yablonski)**: [Miller’s Law](https://lawsofux.com/millers-law/)
+- **Ghibellini & Meier**: [Zeigarnik & Ovsiankina, 2025](https://ideas.repec.org/a/pal/palcom/v12y2025i1d10.1057_s41599-025-05000-w.html)
+- **Scheibehenne, Greifeneder & Todd**: [Choice Overload, 2010](https://abcwest.cogs.indiana.edu/pmwiki/pdf/scheibehenne.options.2010.pdf)
+- **Nielsen Norman Group**: [The 3-Click Rule](https://www.nngroup.com/articles/3-click-rule/) · [10 Usability Heuristics](https://www.nngroup.com/articles/ten-usability-heuristics/) · [Response Times](https://www.nngroup.com/articles/response-times-3-important-limits/) · [Progressive Disclosure](https://www.nngroup.com/articles/progressive-disclosure/) · [IA vs. Navigation](https://www.nngroup.com/articles/ia-vs-navigation/)
+- **W3C (WCAG & WAI)**: [Accessibility Principles](https://www.w3.org/WAI/fundamentals/accessibility-principles/)
+- **Intercom**: [Job Stories](https://www.intercom.com/blog/accidentally-invented-job-stories/)
+- **Martin Fowler**: [Architecture Decision Record](https://www.martinfowler.com/bliki/ArchitectureDecisionRecord.html)
+
+Bacaan, contoh, dan alat lain yang ikut membentuk isinya: [Brad Frost, Atomic Design](https://atomicdesign.bradfrost.com/chapter-2/) · [Laws of UX](https://lawsofux.com/) · [Material Design](https://m3.material.io/foundations/design-tokens/overview) · [NN/g: Empty States](https://www.nngroup.com/articles/empty-state-interface-design/) · [NN/g: Visual Hierarchy](https://www.nngroup.com/articles/visual-hierarchy-ux-definition/) · [Thoughtworks Radar](https://www.thoughtworks.com/radar/techniques/design-system-decision-records).
+
+Aturannya ditulis ulang dengan kata sendiri; kesalahan tafsir tanggung jawab skill ini. Hak cipta dan merek milik pemiliknya masing-masing, dan pencantuman
+di sini bukan berarti mereka mendukung atau terkait dengan skill ini. Kekuatan bukti dan batas tiap aturan ada di [reference/dasar.md](reference/dasar.md).
